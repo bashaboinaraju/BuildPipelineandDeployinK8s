@@ -1,5 +1,5 @@
 public class DemoApplication {
     public static void main(String[] args) {
-        System.out.println("Hello OCI");
+        System.out.println("Hello from OCI Kubernetes");
     }
 }
